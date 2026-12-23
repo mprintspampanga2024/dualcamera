@@ -17,6 +17,14 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     kotlinOptions { jvmTarget = "17" }
+    buildTypes {
+        getByName("release") {
+            // Uses the standard Android debug key so this APK can be installed for testing.
+            // For Play Store distribution, replace with a private release keystore.
+            signingConfig = signingConfigs.getByName("debug")
+            isMinifyEnabled = false
+        }
+    }
 }
 dependencies {
     implementation("androidx.core:core-ktx:1.15.0")

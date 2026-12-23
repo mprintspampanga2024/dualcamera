@@ -1,0 +1,17 @@
+M-PRINTS DUAL VIEW — RELEASE APK BUILD
+
+This project is configured to create a signed release-variant APK for sideloading/testing.
+The release variant currently uses Android's standard debug signing key so the APK is installable.
+This is NOT a private production signing key and should not be used for Google Play publication.
+
+GITHUB STEPS
+1. Extract this ZIP.
+2. Upload all extracted project files/folders to the root of your GitHub repository.
+   The repository root should contain gradlew, app/, gradle/, and .github/.
+3. Commit the files.
+4. Open Actions > Build M-PRINTS Dual View Release APK > Run workflow.
+5. Open the successful run and download the artifact:
+   MPRINTS-Dual-View-Release-APK
+6. Extract the artifact ZIP to find app-release.apk.
+
+The workflow builds with JDK 17 and Android SDK 36.

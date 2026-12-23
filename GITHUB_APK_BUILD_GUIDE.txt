@@ -1,0 +1,37 @@
+M-PRINTS DUAL VIEW — GitHub APK Builder
+
+IMPORTANT: This archive is arranged so that the Android project files and
+.github/workflows/build-apk.yml are both at the repository root.
+
+HOW TO USE
+1. Extract this ZIP on your computer.
+2. Open your GitHub repository.
+3. Upload ALL extracted files and folders (including the hidden .github folder)
+   into the repository root. Do not upload the outer ZIP or nest the files
+   inside another project folder.
+4. Commit the files to the main branch.
+5. Open the repository's Actions tab.
+6. Select "Build M-PRINTS Dual View APK" and click "Run workflow".
+7. When the run succeeds, open the run and download the
+   "MPRINTS-Dual-View-APK" artifact.
+8. Extract the downloaded artifact ZIP. It contains app-debug.apk.
+
+EXPECTED REPOSITORY ROOT
+.github/workflows/build-apk.yml
+app/
+gradle/
+build.gradle.kts
+gradle.properties
+gradlew
+settings.gradle.kts
+
+BUILD DETAILS
+- JDK 17
+- Android SDK Platform 36
+- Android Build Tools 36.0.0
+- Gradle wrapper supplied with the project
+- APK output: app/build/outputs/apk/debug/app-debug.apk
+
+The workflow builds a debug APK; it is not a Play Store-signed release APK.
+The app has not been verified on a physical phone. Simultaneous front/rear
+camera support depends on the phone's camera hardware and Android implementation.
